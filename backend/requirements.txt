@@ -1,0 +1,32 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9          # file uploads
+
+# ── LangGraph + LangChain ─────────────────────────────────────────────────────
+langgraph==0.1.19
+langchain==0.2.6
+langchain-community==0.2.6
+langchain-ollama==0.1.1          # Ollama LangChain integration
+
+# ── Ollama client ─────────────────────────────────────────────────────────────
+ollama==0.2.1                    # official Python client
+
+# ── Neo4j driver ──────────────────────────────────────────────────────────────
+neo4j==5.20.0
+
+# ── Data validation ───────────────────────────────────────────────────────────
+pydantic==2.7.1
+pydantic-settings==2.3.1
+
+# ── PDF / OCR handling ────────────────────────────────────────────────────────
+pypdfium2==4.30.0                # fast PDF → image via PDFium
+Pillow==10.3.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+numpy==1.26.4
+httpx==0.27.0                    # async HTTP (Ollama calls)
+tenacity==8.3.0                  # retry decorator
+python-dotenv==1.0.1
+structlog==24.2.0                # structured logging
+uuid6==2024.1.12
